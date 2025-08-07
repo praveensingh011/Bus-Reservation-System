@@ -12,4 +12,5 @@ A simple console-based **Bus Management System** built using **C++**, designed t
 - Simple text-based UI.
 
 ---
-<img width="2385" height="1677" alt="bus_booking_output" src="https://github.com/user-attachments/assets/02bb9c2e-0a43-4ec2-85fe-3dd674d0229a" />
+<img width="1589" height="1403" alt="bus_booking_praveen_singh_output" src="https://github.com/user-attachments/assets/d9276855-2abd-4afa-98ff-183a8b99d817" />
+
